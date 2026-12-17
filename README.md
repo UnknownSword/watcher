@@ -17,7 +17,7 @@ filesystem events with timestamps.
 ## Build
 
 ``` bash
-gcc -std=c11 cnodel_watch.c -o watcher
+gcc -std=c11 watcher.c -o watcher
 ```
 
 ## Usage
